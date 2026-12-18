@@ -18,6 +18,18 @@ por perfis de acesso.
 A aplicação possui uma interface multiplataforma em React Native e Expo e uma
 API REST desenvolvida em Java com Spring Boot.
 
+## Minha contribuição
+
+Neste projeto em equipe, fui responsável por:
+
+- **Esqueleto do projeto:** a estrutura inicial do repositório, a organização
+  em camadas da API (controller, service, repository, DTO, entity e mapper) e a
+  configuração base de segurança e documentação.
+- **API REST** (Java 21 e Spring Boot): 15 controllers, 18 entidades, autenticação
+  com JWT, controle de acesso por perfil e documentação com Swagger/OpenAPI.
+- **Banco de dados:** modelagem relacional em PostgreSQL, com 24 migrações
+  versionadas pelo Flyway e um perfil de demonstração em H2 com dados fictícios.
+
 ## Funcionalidades
 
 - Autenticação com JWT e controle de acesso por perfil.
